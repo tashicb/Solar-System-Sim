@@ -25,10 +25,6 @@ It simulates the orbit of all 8 planets around the Sun and includes camera contr
 - [Three.js](https://threejs.org/) — JavaScript 3D library
 - HTML5 + CSS + Vanilla JavaScript
 
-## 📸 Demo Preview
-
-![Screenshot](screenshot.png) <!-- Optional: add a screenshot image -->
-
 ## 📄 License
 
 MIT License — free to use and modify.
